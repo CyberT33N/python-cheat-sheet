@@ -36,7 +36,7 @@ pyenv install 3.9
 
 ### Python Latest
 ```
-sudo apt install python3 python3-pip
+sudo apt install python3 python3-pip python3.14-venv
 ```
 
 
